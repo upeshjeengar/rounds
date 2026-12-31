@@ -1,0 +1,12 @@
+node_modules
+.next
+.vercel
+.env*
+*.log
+screen.png
+*.wav
+__pycache__/
+clinic-check.*
+intake.png
+guide.png
+.rounds-data/

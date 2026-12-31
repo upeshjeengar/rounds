@@ -1,0 +1,10 @@
+.env*
+*.py
+*.png
+*.wav
+*.log
+.next
+node_modules
+*.pdf
+!public/examples/rounds-opd-sample.pdf
+!public/examples/prescription-*.png

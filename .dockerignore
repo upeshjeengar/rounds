@@ -1,0 +1,15 @@
+node_modules
+.next
+.git
+.vercel
+.env*
+.rounds-data
+*.log
+*.wav
+*.py
+*.png
+*.pdf
+!public/examples/rounds-opd-sample.pdf
+!public/examples/prescription-*.png
+__pycache__
+clinic-check.*

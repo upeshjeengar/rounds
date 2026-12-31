@@ -1,0 +1,531 @@
+.welcome {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(
+    ellipse at center 35%,
+    #fff 0,
+    #f3f7ff 57%,
+    #e7efff
+  );
+  padding: 30px 18px;
+}
+.setupBox {
+  width: min(100%, 474px);
+  min-width: 0;
+}
+.setupBox > .row {
+  margin: 0 4px 22px;
+}
+.setupBox section,
+.payBox,
+.helpPage section {
+  padding: 32px;
+  box-shadow: 0 14px 48px #2b508015;
+  border-radius: 21px;
+}
+.setupStep,
+.setupTime,
+.tiny,
+.setupBottom,
+.creditCount {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 500;
+}
+.setupStep {
+  font-weight: 700;
+  color: var(--blue);
+}
+.progressLine {
+  display: flex;
+  gap: 6px;
+  margin: 12px 0 27px;
+}
+.progressLine span {
+  height: 4px;
+  flex: 1;
+  background: #e5ebf5;
+  border-radius: 5px;
+}
+.progressLine .filled {
+  background: var(--blue);
+}
+.heroIcon {
+  display: grid;
+  place-items: center;
+  background: #eaf1ff;
+  color: var(--blue);
+  border-radius: 14px;
+  width: 53px;
+  height: 53px;
+  margin-bottom: 18px;
+}
+.heroIcon svg {
+  width: 27px;
+  height: 27px;
+}
+.setupBox p,
+.payBox p {
+  font-size: 14px;
+  margin: 8px 0 14px;
+}
+.setupBox label,
+.payBox label {
+  margin-top: 20px;
+}
+.setupBox input:not([type="checkbox"]),
+.payBox select {
+  font-size: 16px;
+  padding: 13px;
+  margin-top: 9px;
+}
+.tiny,
+.setupButtons,
+.setupBottom,
+.clinicBar,
+.buy,
+.buy a,
+.gold,
+.benefits div,
+.contactRow,
+.sendRx span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.tiny {
+  margin-top: 12px;
+  line-height: 1.55;
+}
+.tiny svg {
+  color: #19865c;
+}
+.setupButtons {
+  margin-top: 25px;
+  gap: 24px;
+}
+.setupButtons .primary {
+  flex: 1;
+  padding: 14px;
+  font-size: 15px;
+}
+.setupBottom {
+  justify-content: space-between;
+  margin: 20px 5px;
+}
+.setupBottom a,
+.setupBox a,
+.supportLink {
+  font-weight: 600;
+  color: var(--blue);
+  font-size: 13px;
+}
+.roleChoice {
+  width: 100%;
+  text-align: left;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 17px 14px;
+  margin-top: 13px;
+  font-size: 15px;
+  justify-content: start;
+  gap: 14px;
+  color: #172641;
+}
+.roleChoice svg:first-child {
+  color: var(--blue);
+  width: 24px;
+  height: 24px;
+}
+.roleChoice svg:last-child {
+  margin-left: auto;
+}
+.roleChoice:hover,
+.roleChoice[aria-pressed="true"] {
+  background: #f2f7ff;
+  border-color: #8aaaf0;
+}
+.clinicBar {
+  padding: 12px 0;
+  gap: 18px;
+  border-bottom: 1px solid var(--line);
+  flex-wrap: wrap;
+}
+.identity {
+  color: #243859;
+  max-width: 52%;
+}
+.identity span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.gold {
+  background: #fff2cc;
+  color: #82520b;
+  border: 1px solid #f3dfa6;
+  padding: 7px 11px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 650;
+}
+.sendRx {
+  width: 100%;
+  margin-top: 17px;
+  color: #146f57;
+  flex-wrap: wrap;
+}
+.sendRx span {
+  background: #f5ecd7;
+  color: #805521;
+  font-size: 11px;
+  border-radius: 7px;
+  padding: 5px 7px;
+  gap: 4px;
+}
+.sendRx span svg {
+  width: 12px;
+  height: 12px;
+}
+.sendRx:disabled {
+  opacity: 0.55;
+}
+.payShade {
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+}
+.payBox {
+  max-height: 94dvh;
+  width: min(100%, 480px);
+  overflow: auto;
+}
+.payBox h1 {
+  margin-top: 15px;
+}
+.benefits {
+  padding: 12px 0;
+  border-block: 1px solid var(--line);
+}
+.benefits div {
+  font-size: 13px;
+  gap: 12px;
+  padding: 7px 0;
+  line-height: 1.5;
+}
+.benefits svg,
+.contactRow svg {
+  color: var(--blue);
+}
+.buy {
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+.buy a {
+  font-size: 13px;
+  font-weight: 600;
+  justify-content: center;
+  flex: 1 1 auto;
+}
+.payBox .fineId {
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.helpPage {
+  max-width: 580px;
+  padding-top: 65px;
+}
+.contactRow {
+  gap: 14px;
+  border-bottom: 1px solid var(--line);
+  padding: 20px 0;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.contactRow em {
+  color: var(--blue);
+  font-size: 14px;
+}
+.intake .clinicBar {
+  margin-bottom: 16px;
+}
+@media (max-width: 680px) {
+  .welcome {
+    padding: 20px 15px;
+  }
+  .setupBox section,
+  .payBox,
+  .helpPage section {
+    padding: 20px;
+  }
+  .clinicBar {
+    gap: 10px;
+  }
+  .identity {
+    max-width: 72%;
+  }
+  .clinicBar .grow {
+    display: none;
+  }
+  .supportLink,
+  .gold {
+    margin-left: auto;
+  }
+  .clinicBar {
+    display: grid;
+    grid-template-columns: 1fr auto;
+  }
+  .identity {
+    max-width: 100%;
+    min-width: 0;
+    justify-content: flex-start;
+  }
+  .creditCount {
+    font-size: 11px;
+  }
+  .setupBox h1,
+  .payBox h1 {
+    font-size: 24px;
+  }
+}
+@media print {
+  .report .mast {
+    padding-bottom: 12pt;
+    border-bottom: 2pt solid #2455ab;
+    margin-bottom: 13pt;
+    gap: 15pt;
+  }
+  .report .mast > div:first-child {
+    min-width: 0;
+  }
+  .report h1.clinicHeading {
+    font-size: 23pt;
+    color: #173f7e;
+    overflow-wrap: anywhere;
+    margin: 0;
+  }
+  .report .visitID {
+    flex: none;
+  }
+  .reportLabel {
+    font-size: 12pt;
+    color: #445572;
+    margin-top: 4pt;
+    font-weight: 600;
+  }
+  .report .sign a {
+    color: #2455ab;
+  }
+  .welcome {
+    display: none;
+  }
+}
+.priceLine {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  color: #345381;
+}
+.priceLine strong {
+  font-size: 22px;
+}
+.payBox input[type="number"] {
+  font-size: 17px;
+}
+.safeBox {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: #edf9f3;
+  border: 1px solid #bfe6d2;
+  color: #155c42;
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin-top: 16px;
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+.safeBox svg {
+  color: #19865c;
+  margin-top: 2px;
+}
+.googleBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  width: 100%;
+  margin-top: 22px;
+  padding: 13px 16px;
+  border-radius: 11px;
+  border: 1px solid #cfd8e8;
+  background: #fff;
+  color: #172641;
+  font-size: 15px;
+  font-weight: 650;
+  box-shadow: 0 2px 6px #1726410d;
+  transition: 0.15s;
+}
+.googleBtn:hover {
+  background: #f6f9ff;
+  border-color: #93b2f0;
+}
+.googleBtn.disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+.accountChip {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #f8faff;
+  margin-bottom: 18px;
+}
+.accountChip img,
+.accountChip .initial {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  flex: none;
+  object-fit: cover;
+}
+.accountChip .initial {
+  display: grid;
+  place-items: center;
+  background: #e6edff;
+  color: var(--blue);
+  font-weight: 700;
+}
+.accountChip div {
+  min-width: 0;
+  display: grid;
+}
+.accountChip strong {
+  font-size: 13px;
+  color: #172641;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.accountChip span {
+  font-size: 12px;
+  color: var(--muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.signOutMini {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--muted);
+  padding: 6px 9px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: #fff;
+}
+.signOutMini svg {
+  width: 14px;
+  height: 14px;
+}
+.roleTag {
+  font-size: 12px;
+  color: var(--muted);
+  max-width: 240px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.pendingBadge {
+  display: inline-grid;
+  place-items: center;
+  min-width: 19px;
+  height: 19px;
+  padding: 0 5px;
+  border-radius: 99px;
+  background: #d53849;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  margin-left: 4px;
+  margin-top: 0;
+}
+.teamBox {
+  margin-top: 18px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #f8faff;
+}
+.teamBox h3 {
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+.teamRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 0;
+  border-top: 1px solid #e7ecf5;
+  font-size: 12.5px;
+}
+.teamRow:first-of-type {
+  border-top: 0;
+  padding-top: 2px;
+}
+.teamRow div {
+  min-width: 0;
+}
+.teamRow strong {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.teamRow span {
+  display: block;
+  color: var(--muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.teamActions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: none;
+}
+.approveBtn {
+  background: #e6f8f1;
+  color: #156c4b;
+  border: 1px solid #b6e3ce;
+  border-radius: 8px;
+  padding: 5px 9px;
+  font-size: 12px;
+}
+.setupBox code {
+  background: #eef2fb;
+  padding: 1px 5px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+.pairSync {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 12px;
+  font-size: 12px;
+  color: #156c4b;
+}
+.pairSync svg {
+  color: #19865c;
+  width: 14px;
+  height: 14px;
+}
